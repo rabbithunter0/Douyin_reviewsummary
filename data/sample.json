@@ -1,0 +1,47 @@
+{
+  "basic_info": {
+    "book_title": "十日终焉",
+    "author": "杀虫队队员",
+    "platform": "番茄小说",
+    "completion_date": "2024-10-31",
+    "word_count": "320.1万",
+    "douyin_account": "铁铁的书架",
+    "print_edition": "已出6册"
+  },
+  "platform_ratings": [
+    {
+      "platform": "番茄小说",
+      "rating": "9.8-9.9",
+      "readers": "760万+",
+      "followers": "300万+"
+    },
+    {
+      "platform": "豆瓣",
+      "rating": "8.0+",
+      "readers": "-",
+      "followers": "-"
+    }
+  ],
+  "comment_estimates": {
+    "video_count": "10-20",
+    "max_likes": "1.0亿+",
+    "comments_per_video": "数百至数千",
+    "total_comments": "5万-10万"
+  },
+  "sentiment_analysis": {
+    "positive_ratio": "65%-70%",
+    "negative_ratio": "30%-35%",
+    "positive_points": [
+      "前期设定惊艳：无限流+时空循环",
+      "角色群像刻画出色",
+      "悬疑氛围营造优秀",
+      "完结圆满"
+    ],
+    "negative_points": [
+      "后期水字数，收尾跌落",
+      "涉嫌抄袭争议",
+      "结局争议大",
+      "实体书质量参差"
+    ]
+  }
+}
