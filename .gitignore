@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Scraped data cache
+cache/
+
+# Generated test output (the real report PDF stays tracked)
+reports/test.pdf
